@@ -1,7 +1,14 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Kreisverkehr, Radweg und 30er-Zone: So soll die L 209 in Landkirchen saniert werden",
+   "link": "https://www.fehmarn24.de/fehmarn/sanierung-der-209-in-landkirchen-plaene-fuer-ausbau-vorgestellt-94613352.html",
+   "datum": "2026-11-29",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Northvolt-Gelände bei Heide: Kommt am Ende nur ein Rechenzentrum?",
    "link": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/northvolt-gelaende-kommt-schlussendlich-nur-ein-rechenzentrum,northvolt-258.html",
@@ -413,13 +420,6 @@
    "link": "https://www.fehmarn24.de/fehmarn/entsorgung-mit-folgen-fehmaraner-geschaeftsfuehrer-steht-vor-gericht-94517563.html",
    "datum": "2026-09-30",
    "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Fehmarn: Rathaus mit Nazi-Parolen beschmiert",
-   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/fehmarn-rathaus-mit-nazi-parolen-beschmiert,regionluebecknews-3128.html",
-   "datum": "2026-09-30",
-   "quelle": "NDR Schleswig-Holstein",
    "rubrik": "insel"
   }
  ]
