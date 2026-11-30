@@ -1,7 +1,28 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Elmshorn: Geschwister-Scholl-Tunnel für Ausbesserungen gesperrt",
+   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/elmshorn-geschwister-scholl-tunnel-fuer-ausbesserungen-gesperrt,regionnorderstedtnews-4318.html",
+   "datum": "2026-11-30",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "tunnel"
+  },
+  {
+   "titel": "Zeitreise: Lina Heydrich auf Fehmarn Teil 2",
+   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/zeitreise-lina-heydrich-auf-fehmarn-teil-2,shmag-15454.html",
+   "datum": "2026-11-30",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
+  {
+   "titel": "Zeitreise: Lina Heydrich - Nachkriegs-Leben auf Fehmarn Teil 1",
+   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/zeitreise-lina-heydrich-nachkriegs-leben-auf-fehmarn-teil-1,shmag-15456.html",
+   "datum": "2026-11-30",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
   {
    "titel": "Kreisverkehr, Radweg und 30er-Zone: So soll die L 209 in Landkirchen saniert werden",
    "link": "https://www.fehmarn24.de/fehmarn/sanierung-der-209-in-landkirchen-plaene-fuer-ausbau-vorgestellt-94613352.html",
@@ -399,27 +420,6 @@
    "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/unterwegs-mit-notfallsanitaetern-von-fehmarn,shmag-13834.html",
    "datum": "2026-10-05",
    "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Früheres AWO-Demenzhotel: Großenbrode zieht die Reißleine",
-   "link": "https://www.fehmarn24.de/ostholstein/frueheres-awo-demenzhotel-grossenbrode-zieht-die-reissleine-94524280.html",
-   "datum": "2026-10-04",
-   "quelle": "fehmarn24",
-   "rubrik": "ostholstein"
-  },
-  {
-   "titel": "Fehmarn: Staatsschutz ermittelt nach Schmierereien am Rathaus",
-   "link": "https://www.fehmarn24.de/fehmarn/fehmarn-staatsschutz-ermittelt-nach-schmierereien-am-rathaus-94521948.html",
-   "datum": "2026-10-02",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Entsorgung mit Folgen? Fehmaraner Geschäftsführer steht vor Gericht",
-   "link": "https://www.fehmarn24.de/fehmarn/entsorgung-mit-folgen-fehmaraner-geschaeftsfuehrer-steht-vor-gericht-94517563.html",
-   "datum": "2026-09-30",
-   "quelle": "fehmarn24",
    "rubrik": "insel"
   }
  ]
