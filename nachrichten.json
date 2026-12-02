@@ -1,20 +1,34 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Hortbetreuung auf Fehmarn droht das Aus",
+   "link": "https://www.fehmarn24.de/fehmarn/fehmarn-der-hortbetreuung-droht-das-aus-94617842.html",
+   "datum": "2026-12-01",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
+  {
+   "titel": "Dörfertour der Posaunen auf Fehmarn fällt aus",
+   "link": "https://www.fehmarn24.de/fehmarn/doerfertour-der-posaunen-auf-fehmarn-faellt-aus-94616061.html",
+   "datum": "2026-11-30",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
+  {
+   "titel": "Zeitreise: Lina Heydrich auf Fehmarn (Teil 2)",
+   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/zeitreise-lina-heydrich-auf-fehmarn-teil-2,shmag-15454.html",
+   "datum": "2026-11-30",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
   {
    "titel": "Elmshorn: Geschwister-Scholl-Tunnel für Ausbesserungen gesperrt",
    "link": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/elmshorn-geschwister-scholl-tunnel-fuer-ausbesserungen-gesperrt,regionnorderstedtnews-4318.html",
    "datum": "2026-11-30",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "tunnel"
-  },
-  {
-   "titel": "Zeitreise: Lina Heydrich auf Fehmarn Teil 2",
-   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/zeitreise-lina-heydrich-auf-fehmarn-teil-2,shmag-15454.html",
-   "datum": "2026-11-30",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "insel"
   },
   {
    "titel": "Zeitreise: Lina Heydrich - Nachkriegs-Leben auf Fehmarn Teil 1",
@@ -405,20 +419,6 @@
    "titel": "Notruf auf Fehmarn - Die Retter von der Sonneninsel",
    "link": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9lZjYwMTMwMy03OGFlLTQ0N2ItYmJkOC0xZjk5ODlhZDliNzM",
    "datum": "2026-10-06",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Großes Ehemaligentreffen bei Life Challenge Fehmarn",
-   "link": "https://www.fehmarn24.de/fehmarn/grosses-ehemaligentreffen-bei-life-challenge-fehmarn-94525339.html",
-   "datum": "2026-10-05",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Unterwegs mit den Notfallsanitätern von Fehmarn",
-   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/unterwegs-mit-notfallsanitaetern-von-fehmarn,shmag-13834.html",
-   "datum": "2026-10-05",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "insel"
   }
