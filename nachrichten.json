@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Fehmaraner Bryan Neumeyer beim Rallycross Weltcup am Start",
+   "link": "https://www.fehmarn24.de/fehmarn/rallycross-weltcup-fehmaraner-bryan-neumeyer-will-aufs-podium-94619801.html",
+   "datum": "2026-12-02",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Hortbetreuung auf Fehmarn droht das Aus",
    "link": "https://www.fehmarn24.de/fehmarn/fehmarn-der-hortbetreuung-droht-das-aus-94617842.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-06",
    "quelle": "fehmarn24",
    "rubrik": "ostholstein"
-  },
-  {
-   "titel": "Notruf auf Fehmarn - Die Retter von der Sonneninsel",
-   "link": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9lZjYwMTMwMy03OGFlLTQ0N2ItYmJkOC0xZjk5ODlhZDliNzM",
-   "datum": "2026-10-06",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "insel"
   }
  ]
 }
