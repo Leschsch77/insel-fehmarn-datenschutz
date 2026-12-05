@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Abfallentsorgung wird deutlich teurer: ZVO dreht an Gebührenschraube",
+   "link": "https://www.fehmarn24.de/fehmarn/im-neuen-jahr-haben-sich-die-kundinnen-und-kunden-des-zweckverbands-ostholstein-zvo-auf-spuerbar-hoehere-gebuehren-einzustellen-94623634.html",
+   "datum": "2026-12-04",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Fehmaraner Bryan Neumeyer beim Rallycross Weltcup am Start",
    "link": "https://www.fehmarn24.de/fehmarn/rallycross-weltcup-fehmaraner-bryan-neumeyer-will-aufs-podium-94619801.html",
@@ -411,13 +418,6 @@
   {
    "titel": "Feuerwehrtechnische Zentrale in Lensahn eingeweiht",
    "link": "https://www.fehmarn24.de/ostholstein/feuerwehrtechnische-zentrale-in-lensahn-eingeweiht-94528121.html",
-   "datum": "2026-10-06",
-   "quelle": "fehmarn24",
-   "rubrik": "ostholstein"
-  },
-  {
-   "titel": "Großenbrode öffnet seine Türen beim großen Dorfwandern",
-   "link": "https://www.fehmarn24.de/ostholstein/grossenbrode-oeffnet-seine-tueren-beim-grossen-dorfwandern-94528016.html",
    "datum": "2026-10-06",
    "quelle": "fehmarn24",
    "rubrik": "ostholstein"
