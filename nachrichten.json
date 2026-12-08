@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Fehmarn bleibt sportlich: SVF verleiht das Sportabzeichen",
+   "link": "https://www.fehmarn24.de/fehmarn/sv-fehmarn-verleiht-sportabzeichen-55-absolventen-geehrt-94629579.html",
+   "datum": "2026-12-08",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Plus von 45 Cent pro Kubikmeter: Trinkwasser auf Fehmarn wird ab 2027 deutlich teurer",
    "link": "https://www.fehmarn24.de/fehmarn/trinkwasser-auf-fehmarn-wird-2027-teurer-wbv-erhoeht-preis-94626085.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-08",
    "quelle": "fehmarn24",
    "rubrik": "ostholstein"
-  },
-  {
-   "titel": "B 207 Anschlussstelle Puttgarden freigegeben",
-   "link": "https://www.fehmarn24.de/fehmarn/b-207-anschlussstelle-puttgarden-fuer-verkehr-freigegeben-94529993.html",
-   "datum": "2026-10-07",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
   }
  ]
 }
