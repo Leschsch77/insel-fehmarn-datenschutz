@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Tourismus-Service Fehmarn plant neue Veranstaltung",
+   "link": "https://www.fehmarn24.de/fehmarn/fehmarn-tourismus-service-plant-neue-veranstaltung-im-spaetsommer-94629637.html",
+   "datum": "2026-12-08",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Fehmarn bleibt sportlich: SVF verleiht das Sportabzeichen",
    "link": "https://www.fehmarn24.de/fehmarn/sv-fehmarn-verleiht-sportabzeichen-55-absolventen-geehrt-94629579.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-09",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "insel"
-  },
-  {
-   "titel": "Wiesn-Flair am Großenbroder Südstrand",
-   "link": "https://www.fehmarn24.de/ostholstein/wiesn-flair-am-grossenbroder-suedstrand-94531812.html",
-   "datum": "2026-10-08",
-   "quelle": "fehmarn24",
-   "rubrik": "ostholstein"
   }
  ]
 }
