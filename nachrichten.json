@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Grüne fordern nach Northvolt-Pleite Abkehr vom geplanten NOK-Tunnel",
+   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/gruene-fordern-nach-northvolt-pleite-abkehr-vom-geplanten-nok-tunnel,noktunnel-100.html",
+   "datum": "2026-12-14",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "tunnel"
+  },
   {
    "titel": "Tourismus-Service Fehmarn plant neue Veranstaltung",
    "link": "https://www.fehmarn24.de/fehmarn/fehmarn-tourismus-service-plant-neue-veranstaltung-im-spaetsommer-94629637.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-09",
    "quelle": "fehmarn24",
    "rubrik": "tunnel"
-  },
-  {
-   "titel": "Autofahrer stürzt auf Fehmarn mehrere Meter in die Tiefe",
-   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/autofahrer-stuerzt-auf-fehmarn-mehrere-meter-in-die-tiefe,regionluebecknews-3196.html",
-   "datum": "2026-10-09",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "insel"
   }
  ]
 }
