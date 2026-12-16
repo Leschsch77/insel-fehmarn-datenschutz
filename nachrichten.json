@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-16",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Kreis Ostholstein: Dänemark darf Fehmarnbelt-Tunnel finanzieren",
+   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/kreis-ostholstein-daenemark-darf-fehmarnbelt-tunnel-finanzieren,regionluebecknews-3552.html",
+   "datum": "2026-12-15",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "tunnel"
+  },
   {
    "titel": "Grüne fordern nach Northvolt-Pleite Abkehr vom geplanten NOK-Tunnel",
    "link": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/gruene-fordern-nach-northvolt-pleite-abkehr-vom-geplanten-nok-tunnel,noktunnel-100.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-09",
    "quelle": "fehmarn24",
    "rubrik": "insel"
-  },
-  {
-   "titel": "Sundtunnel möglicherweise erst 2035 fertig?",
-   "link": "https://www.fehmarn24.de/fehmarn/und-auf-einmal-steht-das-jahr-2035-im-raum-verzoegert-sich-die-fertigstellung-der-hinterlandanbindung-fuer-die-feste-fehmarnbeltquerung-auf-deutscher-94533417.html",
-   "datum": "2026-10-09",
-   "quelle": "fehmarn24",
-   "rubrik": "tunnel"
   }
  ]
 }
