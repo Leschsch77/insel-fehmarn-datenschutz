@@ -1,7 +1,21 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Bundesweite Auszeichnung für Kino auf Fehmarn",
+   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/bundesweite-auszeichnung-fuer-kino-auf-fehmarn,regionluebecknews-3560.html",
+   "datum": "2026-12-17",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
+  {
+   "titel": "US-Unternehmen Lyten will Northvolt-Gelände übernehmen",
+   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/us-unternehmen-lyten-will-northvolt-gelaende-uebernehmen,shmag-16016.html",
+   "datum": "2026-12-17",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
   {
    "titel": "Großenbroder Gemeindevertretung gibt Vorhabenträger grünes Licht für mögliche Gewerbeflächen am Sundtunnel",
    "link": "https://www.fehmarn24.de/ostholstein/grossenbrode-gruenes-licht-fuer-gewerbeflaechen-am-sundtunnel-94642546.html",
@@ -407,20 +421,6 @@
    "datum": "2026-10-14",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "tunnel"
-  },
-  {
-   "titel": "Cyberangriff legt Baustelle am Fehmarnbelt-Tunnel lahm",
-   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/cyberangriff-legt-baustelle-am-fehmarnbelt-tunnel-lahm,shmag-14110.html",
-   "datum": "2026-10-14",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "tunnel"
-  },
-  {
-   "titel": "Planungen für OGS-Erweiterung werden neu aufgerollt",
-   "link": "https://www.fehmarn24.de/fehmarn/fehmarn-planungen-fuer-ogs-erweiterung-werden-neu-aufgerollt-94536264.html",
-   "datum": "2026-10-12",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
   }
  ]
 }
