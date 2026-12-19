@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Bio-Rindfleisch von Fehmarn: Direktvertrieb ab 2027",
+   "link": "https://www.fehmarn24.de/fehmarn/bio-rindfleisch-auf-fehmarn-direktvertrieb-startet-2027-94646717.html",
+   "datum": "2026-12-18",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Bundesweite Auszeichnung für Kino auf Fehmarn",
    "link": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/bundesweite-auszeichnung-fuer-kino-auf-fehmarn,regionluebecknews-3560.html",
@@ -412,13 +419,6 @@
    "titel": "Cyberangriff auf Fehmarnbelt-Tunnel: Was bisher bekannt ist",
    "link": "https://www.ndr.de/nachrichten/schleswig-holstein/cyberangriff-auf-fehmarnbelt-tunnel-was-bisher-bekannt-ist,hackerangriff-150.html",
    "datum": "2026-10-15",
-   "quelle": "NDR Schleswig-Holstein",
-   "rubrik": "tunnel"
-  },
-  {
-   "titel": "Nach Cyberangriff auf Fehmarnbelt-Tunnel: Das raten Experten",
-   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/nach-cyberangriff-auf-fehmarnbelt-tunnel-das-raten-experten,hackerangriff-152.html",
-   "datum": "2026-10-14",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "tunnel"
   }
