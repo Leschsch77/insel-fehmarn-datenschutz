@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Verkauf Northvolt-Gelände: Lyten-Vertrag ist unterschrieben",
+   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/northvolt-verkauf-lyten-vertrag-ist-unterschrieben,lyten-signing-100.html",
+   "datum": "2026-12-21",
+   "quelle": "NDR Schleswig-Holstein",
+   "rubrik": "insel"
+  },
   {
    "titel": "Bio-Rindfleisch von Fehmarn: Direktvertrieb ab 2027",
    "link": "https://www.fehmarn24.de/fehmarn/bio-rindfleisch-auf-fehmarn-direktvertrieb-startet-2027-94646717.html",
@@ -413,13 +420,6 @@
    "link": "https://www.fehmarn24.de/welt/hybride-kriegsfuehrung-in-der-ostsee-cyberangriff-trifft-fehmarnbelt-tunnel-94541851.html",
    "datum": "2026-10-15",
    "quelle": "fehmarn24",
-   "rubrik": "tunnel"
-  },
-  {
-   "titel": "Cyberangriff auf Fehmarnbelt-Tunnel: Was bisher bekannt ist",
-   "link": "https://www.ndr.de/nachrichten/schleswig-holstein/cyberangriff-auf-fehmarnbelt-tunnel-was-bisher-bekannt-ist,hackerangriff-150.html",
-   "datum": "2026-10-15",
-   "quelle": "NDR Schleswig-Holstein",
    "rubrik": "tunnel"
   }
  ]
