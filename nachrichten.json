@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Zurück an Land: „Princess of Schwanitz“ mit zwei Kränen geborgen – Abwrackung im Januar",
+   "link": "https://www.fehmarn24.de/fehmarn/princess-of-schwanitz-geborgen-letzte-chance-zum-abschied-94651167.html",
+   "datum": "2026-12-22",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Keiner muss allein feiern: Diese Treffpunkte und Angebote gibt es an Weihnachten auf Fehmarn",
    "link": "https://www.fehmarn24.de/fehmarn/weihnachten-auf-fehmarn-nicht-allein-angebote-fuer-die-feiertage-94650210.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-16",
    "quelle": "fehmarn24",
    "rubrik": "tunnel"
-  },
-  {
-   "titel": "Nach 34 Jahren Familiengeschichte: Betreiber der „Doppeleiche“ brechen zur Weltreise auf",
-   "link": "https://www.fehmarn24.de/fehmarn/restaurant-doppeleiche-in-burg-familie-durante-uebergibt-94544668.html",
-   "datum": "2026-10-16",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
   }
  ]
 }
