@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Großfeuer auf Fehmarn an Heiligabend: Flammen greifen auf Pferdehalle über",
+   "link": "https://www.fehmarn24.de/fehmarn/ein-grossfeuer-hat-am-fruehen-donnerstagmorgen-24-dezember-zahlreiche-feuerwehrkraefte-auf-fehmarn-in-atem-gehalten-94653782.html",
+   "datum": "2026-12-24",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Zurück an Land: „Princess of Schwanitz“ mit zwei Kränen geborgen – Abwrackung im Januar",
    "link": "https://www.fehmarn24.de/fehmarn/princess-of-schwanitz-geborgen-letzte-chance-zum-abschied-94651167.html",
@@ -414,13 +421,6 @@
    "datum": "2026-10-18",
    "quelle": "NDR Schleswig-Holstein",
    "rubrik": "insel"
-  },
-  {
-   "titel": "Nach Cyberangriff auf FLC: Bauarbeiten am Tunnel laufen schrittweise wieder an",
-   "link": "https://www.fehmarn24.de/fehmarn/cyberangriff-auf-flc-arbeiten-am-fehmarnbelt-laufen-wieder-an-94545050.html",
-   "datum": "2026-10-16",
-   "quelle": "fehmarn24",
-   "rubrik": "tunnel"
   }
  ]
 }
