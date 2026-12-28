@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Frühschoppen in Petersdorf und Lasershow in Burg: So feiert Fehmarn Silvester 2026",
+   "link": "https://www.fehmarn24.de/fehmarn/silvester-2026-auf-fehmarn-fruehschoppen-party-boellerverbot-94655412.html",
+   "datum": "2026-12-27",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Großfeuer auf Fehmarn an Heiligabend: Flammen greifen auf Pferdehalle über",
    "link": "https://www.fehmarn24.de/fehmarn/ein-grossfeuer-hat-am-fruehen-donnerstagmorgen-24-dezember-zahlreiche-feuerwehrkraefte-auf-fehmarn-in-atem-gehalten-94653782.html",
@@ -413,13 +420,6 @@
    "link": "https://www.fehmarn24.de/fehmarn/sturmflut-auf-fehmarn-hauptsteg-am-suedstrand-schwer-beschaedigt-94546774.html",
    "datum": "2026-10-18",
    "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "So läuft das Drachenfest auf Fehmarn",
-   "link": "https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/so-laeuft-drachenfest-auf-fehmarn,shmag-14204.html",
-   "datum": "2026-10-18",
-   "quelle": "NDR Schleswig-Holstein",
    "rubrik": "insel"
   }
  ]
