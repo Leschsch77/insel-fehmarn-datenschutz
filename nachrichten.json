@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Landjugend Fehmarn lädt im neuen Jahr zum Anbaden ein",
+   "link": "https://www.fehmarn24.de/fehmarn/anbaden-auf-fehmarn-landjugend-laedt-am-januar-ein-94657453.html",
+   "datum": "2026-12-29",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Frühschoppen in Petersdorf und Lasershow in Burg: So feiert Fehmarn Silvester 2026",
    "link": "https://www.fehmarn24.de/fehmarn/silvester-2026-auf-fehmarn-fruehschoppen-party-boellerverbot-94655412.html",
@@ -412,13 +419,6 @@
    "titel": "Neuer Vorstand im zweiten Anlauf: Thomas Hillebrand führt Kirchner-Verein Fehmarn",
    "link": "https://www.fehmarn24.de/fehmarn/kirchner-verein-fehmarn-thomas-hillebrand-neuer-vorsitzender-94547602.html",
    "datum": "2026-10-19",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Verwüstung am Südstrand und umgestürzter Baum: Wind und Wellen treffen Fehmarn",
-   "link": "https://www.fehmarn24.de/fehmarn/sturmflut-auf-fehmarn-hauptsteg-am-suedstrand-schwer-beschaedigt-94546774.html",
-   "datum": "2026-10-18",
    "quelle": "fehmarn24",
    "rubrik": "insel"
   }
