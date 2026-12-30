@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "KI-App „Future“: Fehmaraner Giulian Rambow entwickelt Lernapp für Jugendliche",
+   "link": "https://www.fehmarn24.de/fehmarn/ki-app-future-16-jaehriger-aus-teschendorf-entwickelt-lernapp-94658501.html",
+   "datum": "2026-12-30",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Landjugend Fehmarn lädt im neuen Jahr zum Anbaden ein",
    "link": "https://www.fehmarn24.de/fehmarn/anbaden-auf-fehmarn-landjugend-laedt-am-januar-ein-94657453.html",
@@ -412,13 +419,6 @@
    "titel": "Verkauf statt teurer Sanierung: Petersdorf baut modernen Treffpunkt direkt ins Kirchenschiff",
    "link": "https://www.fehmarn24.de/fehmarn/pastorat-petersdorf-vor-verkauf-glasraum-in-kirche-geplant-94549487.html",
    "datum": "2026-10-20",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Neuer Vorstand im zweiten Anlauf: Thomas Hillebrand führt Kirchner-Verein Fehmarn",
-   "link": "https://www.fehmarn24.de/fehmarn/kirchner-verein-fehmarn-thomas-hillebrand-neuer-vorsitzender-94547602.html",
-   "datum": "2026-10-19",
    "quelle": "fehmarn24",
    "rubrik": "insel"
   }
