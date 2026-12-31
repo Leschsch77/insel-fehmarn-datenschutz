@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Jahresabschlusskonzert in Petersdorf: Vier Gruppen spielen in der Sankt-Johannis-Kirche",
+   "link": "https://www.fehmarn24.de/fehmarn/jahresabschlusskonzert-in-petersdorf-vier-gruppen-spielen-in-kirche-94660362.html",
+   "datum": "2026-12-31",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "KI-App „Future“: Fehmaraner Giulian Rambow entwickelt Lernapp für Jugendliche",
    "link": "https://www.fehmarn24.de/fehmarn/ki-app-future-16-jaehriger-aus-teschendorf-entwickelt-lernapp-94658501.html",
@@ -412,13 +419,6 @@
    "titel": "Standardbauten gegen Kostendruck: Petersdorf erhält größeres Muster-Feuerwehrhaus",
    "link": "https://www.fehmarn24.de/fehmarn/neubau-feuerwehr-westfehmarn-vier-millionen-euro-fuer-petersdorf-94550879.html",
    "datum": "2026-10-21",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Verkauf statt teurer Sanierung: Petersdorf baut modernen Treffpunkt direkt ins Kirchenschiff",
-   "link": "https://www.fehmarn24.de/fehmarn/pastorat-petersdorf-vor-verkauf-glasraum-in-kirche-geplant-94549487.html",
-   "datum": "2026-10-20",
    "quelle": "fehmarn24",
    "rubrik": "insel"
   }
