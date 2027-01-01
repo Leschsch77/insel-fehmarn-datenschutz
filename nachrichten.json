@@ -1,7 +1,14 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "anzahl": 60,
  "eintraege": [
+  {
+   "titel": "Die Rathaus-Apotheke bleibt in Familienhand",
+   "link": "https://www.fehmarn24.de/fehmarn/rathaus-apotheke-in-burg-dr-annika-jansen-uebernimmt-2027-94660389.html",
+   "datum": "2026-12-31",
+   "quelle": "fehmarn24",
+   "rubrik": "insel"
+  },
   {
    "titel": "Jahresabschlusskonzert in Petersdorf: Vier Gruppen spielen in der Sankt-Johannis-Kirche",
    "link": "https://www.fehmarn24.de/fehmarn/jahresabschlusskonzert-in-petersdorf-vier-gruppen-spielen-in-kirche-94660362.html",
@@ -411,13 +418,6 @@
   {
    "titel": "Gedenkstein zur Erinnerung der auf See gebliebenen Berufsfischer aufgestellt",
    "link": "https://www.fehmarn24.de/fehmarn/gedenkstein-zur-erinnerung-an-auf-see-gebliebene-fischer-aufgestellt-94551295.html",
-   "datum": "2026-10-21",
-   "quelle": "fehmarn24",
-   "rubrik": "insel"
-  },
-  {
-   "titel": "Standardbauten gegen Kostendruck: Petersdorf erhält größeres Muster-Feuerwehrhaus",
-   "link": "https://www.fehmarn24.de/fehmarn/neubau-feuerwehr-westfehmarn-vier-millionen-euro-fuer-petersdorf-94550879.html",
    "datum": "2026-10-21",
    "quelle": "fehmarn24",
    "rubrik": "insel"
